@@ -4,6 +4,7 @@
 
 **Стек:** React 19, TypeScript (strict), Vite, Tailwind CSS 4, TanStack Query 5, React Router, Zod, Vitest + React Testing Library.
 
+- Демо: https://vacancies-pi.vercel.app
 - Завдання: [docs/TASK.md](docs/TASK.md)
 - Документація API: [docs/API.md](docs/API.md)
 
