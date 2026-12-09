@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #1f2c47;
+  --color-muted: #6b7280;
+  --color-subtle: #6e7283;
+  --color-line: #adb8cc;
+  --color-divider: #e5e7eb;
+  --color-canvas: #f3f5f7;
+  --color-link: #0074ad;
+  --color-brand: #d81b60;
+  --color-brand-strong: #ad1457;
+  --color-brand-soft: #fde7ef;
+  --color-hot: #b03000;
+  --color-hot-soft: #ffe8e0;
+  --color-closed: #4b5563;
+  --color-closed-soft: #e5e7eb;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-link outline-2 outline-offset-2;
+  }
+}
+
+@utility vacancy-card-grid {
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+  grid-template-areas:
+    'logo head fav'
+    'logo meta fav'
+    'logo tags date';
+}
+
+@utility checkbox-checkmark {
+  &:checked {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+}

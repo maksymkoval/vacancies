@@ -1,0 +1,12 @@
+node_modules
+dist
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+.vercel
+coverage
+
+# Claude Code
+.claude/.checks-pending
+.claude/settings.local.json
